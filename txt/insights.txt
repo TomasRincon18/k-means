@@ -1,0 +1,7 @@
+--- EDA INSIGHTS ---
+1. Overall Dataset: 541909 rows. Most sales are from the UK (84.58%).
+2. Cancellations: Approximately 1.96% of orders are cancellations.
+3. Seasonality: Check 'monthly_revenue_trend.png'. Significant peak around November (pre-Christmas).
+4. Peak Shopping Hours: The busiest time is between 10:00 and 15:00.
+5. Top Product: PAPER CRAFT , LITTLE BIRDIE with 80995 units sold.
+6. Customer Data: 135080 records missing CustomerID, which might represent guest checkouts.

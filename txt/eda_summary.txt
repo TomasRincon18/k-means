@@ -1,0 +1,39 @@
+--- Dataset Info ---
+<class 'pandas.DataFrame'>
+RangeIndex: 541909 entries, 0 to 541908
+Data columns (total 8 columns):
+ #   Column       Non-Null Count   Dtype         
+---  ------       --------------   -----         
+ 0   InvoiceNo    541909 non-null  object        
+ 1   StockCode    541909 non-null  object        
+ 2   Description  540455 non-null  object        
+ 3   Quantity     541909 non-null  int64         
+ 4   InvoiceDate  541909 non-null  datetime64[us]
+ 5   UnitPrice    541909 non-null  float64       
+ 6   CustomerID   406829 non-null  float64       
+ 7   Country      541909 non-null  str           
+dtypes: datetime64[us](1), float64(2), int64(1), object(3), str(1)
+memory usage: 33.1+ MB
+
+--- Missing Values ---
+InvoiceNo           0
+StockCode           0
+Description      1454
+Quantity            0
+InvoiceDate         0
+UnitPrice           0
+CustomerID     135080
+Country             0
+dtype: int64
+--- Descriptive Statistics ---
+            Quantity  ...     CustomerID
+count  541909.000000  ...  406829.000000
+mean        9.552250  ...   15287.690570
+min    -80995.000000  ...   12346.000000
+25%         1.000000  ...   13953.000000
+50%         3.000000  ...   15152.000000
+75%        10.000000  ...   16791.000000
+max     80995.000000  ...   18287.000000
+std       218.081158  ...    1713.600303
+
+[8 rows x 4 columns]

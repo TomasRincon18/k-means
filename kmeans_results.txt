@@ -1,0 +1,11 @@
+K-Means Results (K=4)
+Final Inertia: 3938.51
+
+Cluster Profiles:
+        Recency Frequency Monetary      
+           mean      mean     mean count
+Cluster                                 
+0         18.12      2.15   551.82   837
+1         12.13     13.71  8074.27   716
+2         71.08      4.08  1802.83  1173
+3        182.50      1.32   343.45  1612
